@@ -35,6 +35,7 @@ Password: **mobile**
 ## Updating SwaraVM
 Given that SwaraVM is build on top of Security Onion, we highly encourage using the soup script to automatically install the available updates for both lubuntu and Security Onion. 
 * sudo soup
+
 Press enter to confirm and watch for any user input that may be required. 
 
 ## Tools and utilities
