@@ -41,5 +41,4 @@ Press enter to confirm and watch for any user input that may be required.
 ## Tools and utilities
 A majority of the tools included in swaraVM are either cloned from github, installed via pip/pip3 or direct downloads from the respective websites. Most of which have wiki’s or guides for updating the respective tools. This readily simplifies the update process, as you have full control of which tools you would like to update yourself individually. We refer to this approach as **Maintain It Yourself (MIY)**. 
 
-**Note**: Some of the tools are located in the swara folder on the desktop. 
- 
+**Note**: Some of the tools and utilities are located in the swara folder on the desktop. They are grouped into the various infosec related disciplines or fields. 
