@@ -14,7 +14,7 @@ SwaraVM has a wide variety of pre-installed tools and utilities. Catering to net
 ### SwaraVM for Android
 * Virtual Disk Image Format (VDI) -> Download [here](https://drive.google.com/drive/u/1/folders/1kDO-9FgIzEiPjZiQF1HLnr9SF45o0fQc)
 * Open Virtualization Format (OVA) v1.0 -> Download [here](https://drive.google.com/open?id=1dkAH9UdRVajh-orNK_9Px8o-2KMUnv8x)
-* Open Virtualization Format (OVA) v2.0 -> Download link will be available here soon
+* Open Virtualization Format (OVA) v2.0 -> Download [here](https://drive.google.com/open?id=1DteRMsyyKHoj3ZngFMsXoYlGVkwWYmyP)
 * Open Virtualization Format (OVF) v1.0 -> Download [here](https://drive.google.com/drive/folders/1t19T9G6mCRtE9Pf1Ou2N7Jecug_t2MEl?usp=sharing)
 * Open Virtualization Format (OVF) v2.0 -> Download [here](https://drive.google.com/open?id=1BytnKCKITv2FUNa5iZUUTlgoVPlK4tgM)
 
