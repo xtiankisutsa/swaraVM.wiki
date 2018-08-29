@@ -6,7 +6,7 @@ SwaraVM has a wide variety of pre-installed tools and utilities. Catering to net
 ## Requirements
 ### SwaraVM for Android
 * Linux. Mac or Windows host
-* At least 2 CPU processors (the more the better)
+* At least 2 CPU cores (the more the better)
 * RAM 4GB recommended (the more the better i.e. 8GB when running traffic analysis)
 * 50 GB free disk space (will grow depending on analysis)
 * Virtualbox 5.2+ 
