@@ -27,7 +27,7 @@ If you downloaded the VDI file, you only need to extract the file, go into the e
 
 **Note**: Extracting part1 of the compressed set of files, will usually automatically decompress the rest of the files. 
 
-Be sure to update the SwaraVM to match your keyboard setup and language, using the command **sudo dpkg-reconfigure keyboard-configuration** or by using the Region & Language setting. 
+Be sure to update the SwaraVM to match your keyboard setup and language, using the command **sudo dpkg-reconfigure keyboard-configuration** or by using the **Region & Language setting**. 
 
 ## Credentials
 Username: **swara** 
