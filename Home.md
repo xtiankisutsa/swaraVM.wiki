@@ -13,7 +13,7 @@ SwaraVM has a wide variety of pre-installed tools and utilities. Catering to net
 
 ## Download (Alpha 1.1.0)
 ### SwaraVM for Android
-![Alt](https://github.com/xtiankisutsa/swaraVM/blob/master/sample_setup.png)
+![Alt](https://github.com/xtiankisutsa/swaraVM/blob/master/swaraVM.png)
 
 * Open Virtualization Format (OVF) v1.0 -> Download [here](https://drive.google.com/open?id=1c2mR4u2KS8j7fFA3jN3hAVgRzATw-KJ8)
 * Open Virtualization Format (OVF) v2.0 -> Download [here](https://drive.google.com/open?id=1rR3GEbpI-5ukk89AMYD_BKrSTltkajYO)
