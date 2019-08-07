@@ -9,7 +9,8 @@ SwaraVM has a wide variety of pre-installed tools and utilities. Catering to net
 * At least 2 CPU cores (the more the better)
 * RAM 4GB recommended (the more the better i.e. 8GB when running traffic analysis)
 * 50 GB free disk space (will grow depending on analysis)
-* Virtualbox 5.2+ 
+* Virtualbox 5.2+
+* VirtualBox Extension Pack
 
 ## Download (Alpha 1.1.0)
 ### SwaraVM for Android
@@ -22,11 +23,9 @@ SwaraVM has a wide variety of pre-installed tools and utilities. Catering to net
 * **Coming soon**
 
 ## Installation
-After installing virtualbox and downloading the respective OVA or OVF files, simply extract them and proceed to import it into Virtualbox using the Import Appliance utility under the File menu item on virtualbox. 
+After installing virtualbox and downloading the respective OVA files, simply extract them and proceed to import it into Virtualbox using the Import Appliance utility under the File menu item on virtualbox. 
 
-If you downloaded the VDI file, you only need to extract the file, go into the extracted folder and double click on the swaraVM virtual machine definition file not the VDI file. This should open the VM directly on virtualbox. The alternative is to select the file, then open with virtualbox for the same result. 
-
-**Note**: Extracting part1 of the compressed set of files, will usually automatically decompress the rest of the files. 
+**Note**: Extracting the first split file of the compressed set of files, will usually automatically decompress the rest of the files. 
 
 Be sure to update the SwaraVM to match your keyboard setup and language, using the command **sudo dpkg-reconfigure keyboard-configuration** or by using the **Region & Language setting**. 
 
